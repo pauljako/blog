@@ -5,3 +5,4 @@
 title: Home
 layout: home
 ---
+[/rss feed/](feed.xml)
