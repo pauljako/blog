@@ -12,7 +12,7 @@ jobs:
 
     runs-on: docker
     container:
-      image: docker/dind
+      image: docker:dind
 
     steps:
     - uses: actions/checkout@v4
