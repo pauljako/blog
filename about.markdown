@@ -4,15 +4,11 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+Hey!
+I am pauljako and I like programming.
+In this Blog I sometimes post things I discovered, or find interesting.
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
-
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
-
-
-[jekyll-organization]: https://github.com/jekyll
+## Contact
+- E-Mail: [pauljako@pauljako.de](mailto:pauljako@pauljako.de)
+- Matrix: [@pauljako:pauljako.de](https://matrix.to/#/@pauljako:pauljako.de)
+- My Website: [pauljako.de](https://pauljako.de)
